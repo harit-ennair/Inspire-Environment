@@ -38,5 +38,4 @@ public interface ActivityService {
     void removeStudentFromActivity(Long activityId, Long studentId);
 
     void deleteActivity(Long id);
-
 }
